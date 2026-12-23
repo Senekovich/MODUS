@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+slprj/
+*.slxc
+*.autosave
+.env
+software/logs/
+software/photos/
+software/calibration.json

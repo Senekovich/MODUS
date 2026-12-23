@@ -1,0 +1,25 @@
+flowchart TB
+  subgraph S1["1S系"]
+    B1["1S バッテリー"] --> SW1["スイッチ1"] --> BC["昇圧コンバータ"] --> MCU["マイコン"]
+  end
+  subgraph S2["2S系"]
+    B2["2S バッテリー"] --> SW2["スイッチ2"] --> DRV["モータードライバ"]
+    DRV --> MR["右モーター"]
+    DRV --> ML["左モーター"]
+  end
+  MCU -->|GPIO| FET["MOSFET"] --> NI["ニクロム線"]
+  MCU -->|USB| RF["無線モジュール"]
+  MCU -->|3.3V| GPS["GPS受信機"]
+  MCU -->|CSI| CAM["カメラ"]
+  MCU -->|3.3V| IMU["9軸センサ"]
+  MCU -->|GPIO| DRV
+  MR --> EA["エンコーダA"] --> MCU
+  ML --> EB["エンコーダB"] --> MCU
+  GND["★スターグラウンド"]
+  B1 -.->|GND| GND
+  B2 -.->|GND| GND
+  MCU -.->|GND| GND
+  RF -.->|GND| GND
+  GPS -.->|GND| GND
+  IMU -.->|GND| GND
+  DRV -.->|GND| GND

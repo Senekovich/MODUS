@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+message: このプロジェクトを引用する際は、以下の情報をお使いください。
+title: "MODUS: Open-source modular CanSat rover"
+type: software
+authors:
+  - name: TachikawaGlazers

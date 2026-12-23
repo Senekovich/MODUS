@@ -1,0 +1,42 @@
+記号,値,役割,フットプリント
+C1,100µF 10V以上,パスコン 5V,CP_Radial_D6.3mm_P2.50mm
+C2,0.1µF,パスコン 5V,C_Disc_D5.0mm_W2.5mm_P5.00mm
+C3,0.1µF,パスコン 3V3,C_Disc_D5.0mm_W2.5mm_P5.00mm
+C4,0.1µF,パスコン 5V,C_Disc_D5.0mm_W2.5mm_P5.00mm
+C5,0.1µF,パスコン 5V,C_Disc_D5.0mm_W2.5mm_P5.00mm
+C6,0.1µF,パスコン VM,C_Disc_D5.0mm_W2.5mm_P5.00mm
+C7,0.1µF,パスコン VM,C_Disc_D5.0mm_W2.5mm_P5.00mm
+C8,0.1µF,パスコン VM,C_Disc_D5.0mm_W2.5mm_P5.00mm
+C9,1000µF 16V以上,パスコン VM,CP_Radial_D10.0mm_P5.00mm
+F1,1A程度,1S系ヒューズ,PinHeader_1x02_P2.54mm_Vertical
+F2,2〜3A程度,2S系ヒューズ,PinHeader_1x02_P2.54mm_Vertical
+H1,M3,取付穴,MountingHole_3.2mm_M3
+H2,M3,取付穴,MountingHole_3.2mm_M3
+H3,M3,取付穴,MountingHole_3.2mm_M3
+H4,M3,取付穴,MountingHole_3.2mm_M3
+J1,JST-PH 2P,1S電池,JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical
+J2,JST-PH 2P,2S電池,JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical
+JEA,4P(未実装可),エンコーダA,PinHeader_1x04_P2.54mm_Vertical
+JEB,4P(未実装可),エンコーダB,PinHeader_1x04_P2.54mm_Vertical
+JMA,2P,モーターA,PinHeader_1x02_P2.54mm_Vertical
+JMB,2P,モーターB,PinHeader_1x02_P2.54mm_Vertical
+JNI,2P,ニクロム線,PinHeader_1x02_P2.54mm_Vertical
+JP1,ジャンパ,昇圧コンバータ有効化,PinHeader_1x02_P2.54mm_Vertical
+JSP,4P,予備GPIO,PinHeader_1x04_P2.54mm_Vertical
+Q1,IRLZ34N,ニクロム線用MOSFET,TO-220-3_Vertical
+R1,100Ω,ゲート直列抵抗,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R2,10kΩ,ゲートプルダウン,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+SW1,2A以上,1S系スイッチ,PinHeader_1x02_P2.54mm_Vertical
+SW2,3A以上,2S系スイッチ,PinHeader_1x02_P2.54mm_Vertical
+TP1,TP,テスト端子 GND,TestPoint_THTPad_D2.0mm_Drill1.0mm
+TP2,TP,テスト端子 5V,TestPoint_THTPad_D2.0mm_Drill1.0mm
+TP3,TP,テスト端子 3V3,TestPoint_THTPad_D2.0mm_Drill1.0mm
+TP4,TP,テスト端子 VM,TestPoint_THTPad_D2.0mm_Drill1.0mm
+U1,未購入,昇圧コンバータ用ソケット,PinSocket_1x04_P2.54mm_Vertical
+U2,3.3V,3.3Vレギュレータ用ソケット,PinSocket_1x03_P2.54mm_Vertical
+U3,ソケット2x20,Raspberry Pi用ソケット,PinSocket_2x20_P2.54mm_Vertical
+U4,I2C,9軸センサ用ソケット,PinSocket_1x04_P2.54mm_Vertical
+U5,UART+1PPS,GPS用ソケット,PinSocket_1x05_P2.54mm_Vertical
+U6,SPI+電源,LoRa用ソケット,PinSocket_1x08_P2.54mm_Vertical
+U7,L293DNE,モーターAドライバ,DIP-16_W7.62mm
+U8,L293DNE,モーターBドライバ,DIP-16_W7.62mm
